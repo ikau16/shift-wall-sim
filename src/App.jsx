@@ -798,6 +798,12 @@ export default function App() {
           </div>
         </div>
       </header>
+      {/* ==================== PR表記 ==================== */}
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 pt-2.5 text-right">
+        <p className="text-[11px] text-slate-500">
+          ※PR：当サイトはアフィリエイト広告を利用しています
+        </p>
+      </div>
 
       <main className="max-w-5xl mx-auto px-4 sm:px-6 pt-6">
         {/* ==================== STEP 1: かんたん診断 ==================== */}
