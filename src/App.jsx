@@ -2056,6 +2056,63 @@ export default function App() {
             </section>
           </div>
         )}
+        {/* ==================== SEO用 解説＆Q&Aセクション ==================== */}
+        <section className="mt-10 bg-white rounded-3xl border border-slate-200/90 shadow-sm p-6 sm:p-8 space-y-6">
+          <div className="space-y-1.5">
+            <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-indigo-50 text-indigo-700 border border-indigo-200/70">
+              2026年最新ルール解説
+            </span>
+            <h2 className="text-lg sm:text-xl font-extrabold text-slate-900">
+              大学生の「年収の壁・扶養」よくある質問（Q&A）
+            </h2>
+            <p className="text-xs sm:text-sm text-slate-500">
+              シミュレーション結果を見るうえで間違えやすいポイントをまとめました。
+            </p>
+          </div>
+
+          <div className="space-y-3">
+            {[
+              {
+                q: '19〜22歳の「150万円の壁」と「136万円の壁」の違いは？',
+                a: '150万円の壁は「健康保険の扶養（今後1年間の見込み収入・交通費込み）」の基準です。一方、136万円の壁は「親の所得税上の扶養控除（暦年1〜12月・交通費除く）」に影響する目安です。判定期間も交通費の扱いも異なるため、本ツールでは2つを分けて計算しています。',
+              },
+              {
+                q: '交通費は年収の壁に含まれますか？',
+                a: '税金の壁（所得税・扶養控除）では、非課税限度額内の通勤手当は原則「含まれません」。ただし、健康保険の扶養判定では「原則含まれる」ため、交通費が高いバイト先ほど健康保険の150万円（または130万円）の壁に早く到達しやすくなります。',
+              },
+              {
+                q: 'バイトを掛け持ちしている場合、週20時間の社会保険加入はどう判定されますか？',
+                a: '掛け持ちの合計時間ではなく、「1社ごとの週の所定労働時間」で判定されます。合計で週20時間を超えていても、すべてのバイト先が1社あたり週20時間未満であれば、それだけで短時間労働者の社会保険加入対象になるわけではありません。',
+              },
+              {
+                q: '昼間学生でも週20時間以上働くと社会保険に入りますか？',
+                a: '昼間学生は原則として短時間労働者の社会保険加入要件（週20時間）の対象外です。ただし、休学中・夜間・通信課程の方や、通常の社員と同様の労働時間（所定労働時間の4分の3以上など）で働く場合は加入対象となることがあります。',
+              },
+              {
+                q: '年末にシフトを増やしすぎて壁を超えそうなときはどうすればいい？',
+                a: 'まずは本ツールの「来月あと＋◯時間シフトを増やしたら？」で影響を確認しましょう。特に12月支給分の給与が年内にカウントされるか（締め日・支払日）が重要なので、不安な場合はバイト先の給与明細と支払日を確認し、早めにシフトを調整するのがおすすめです。',
+              },
+            ].map((item, idx) => (
+              <details
+                key={idx}
+                className="group bg-slate-50/80 border border-slate-200/80 rounded-2xl p-4 open:bg-indigo-50/30 open:border-indigo-200 transition-colors"
+              >
+                <summary className="font-bold text-sm text-slate-900 cursor-pointer list-none flex items-center justify-between gap-2">
+                  <span className="flex items-start gap-2">
+                    <span className="text-indigo-600 font-extrabold shrink-0">Q.</span>
+                    <span>{item.q}</span>
+                  </span>
+                  <span className="text-slate-400 text-xs shrink-0 group-open:rotate-180 transition-transform">
+                    ▼
+                  </span>
+                </summary>
+                <p className="mt-2.5 pt-2.5 border-t border-slate-200/60 text-xs sm:text-sm text-slate-600 leading-relaxed pl-6">
+                  {item.a}
+                </p>
+              </details>
+            ))}
+          </div>
+        </section>
 
         {/* ==================== フッター（出典・免責） ==================== */}
         <footer className="mt-10 bg-slate-100/90 border border-slate-200 rounded-2xl p-4 sm:p-5 text-xs text-slate-600 flex items-start gap-3">
