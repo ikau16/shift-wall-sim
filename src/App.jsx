@@ -43,6 +43,7 @@ import {
   Layers,
   Settings2,
 } from 'lucide-react';
+import { PrCardSection } from './components/PrCardSection'
 
 // ============================================================================
 // 年度別 制度定数（法改正時は該当年度のみ更新）
@@ -2060,6 +2061,7 @@ export default function App() {
                 </div>
               )}
             </section>
+            <PrCardSection remainingAmount={0} />
           </div>
         )}
         {/* ==================== SEO用 解説＆Q&Aセクション ==================== */}
